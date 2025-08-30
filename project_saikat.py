@@ -7,7 +7,6 @@ days = int(input("Enter the number of days to calculate cost: "))
 
 groups = []   # to store all animal groups
 
-# Keep asking user for groups until they type 'no'
 while True:
     group_name = input("\nEnter group name (cow): ")
     num_animals = int(input(f"Enter number of {group_name}: "))
@@ -28,7 +27,7 @@ while True:
     if more == "no":
         break
 
-print("\n📊 Feed Cost Summary 📊")
+print("\n Feed Cost Summary ")
 total_cost = 0
 
 
@@ -49,3 +48,4 @@ for g in groups:
 print("\n---------------------------------")
 print(f"Total Feed Cost for {days} days = {total_cost:.2f} BDT")
 print("---------------------------------")
+
